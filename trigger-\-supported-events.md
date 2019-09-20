@@ -21,4 +21,8 @@ payment_method.attached
 
 Events are triggered by making corresponding requests against the Stripe API, setting up additional objects as necessary. This means that triggering events will have side effects and will have properly backed API objects.
 
-All triggers are defined in `pkg/requests/examples.go`.
+## Adding new triggers
+All triggers are defined in `pkg/requests/examples.go`. They are setup as basic API requests so if you're comfortable, feel free to open a pull request adding new ones!
+
+## Requesting new triggers
+If you're having trouble adding a trigger, please open a [feature request](https://github.com/stripe/stripe-cli/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=) that we add one.
