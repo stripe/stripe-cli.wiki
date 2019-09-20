@@ -1,0 +1,1 @@
+Extended and advanced documentation for the Stripe CLI
