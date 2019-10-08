@@ -16,7 +16,7 @@ On macOS or Linux, you can move this file to `/usr/local/bin` or `/usr/bin` loca
 
 New updates will be pushed to package managers as soon as they're released. Update the CLI through each package manager's update command:
 
-* `homebrew upgrade stripe`
+* `brew upgrade stripe`
 * `apt-get upgrade stripe`
 * `yum upgrade stripe`
 * `scoop update`
