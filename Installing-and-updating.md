@@ -8,7 +8,7 @@ The easiest way to install the CLI is with a package manager for your operating 
 
 Alternatively, if you do not or cannot use a package manager, you can download the binary executable and use that without having to install and additional dependencies. Find our [latest release](https://github.com/stripe/stripe-cli/releases/latest) and download the `stripe_X.X.X_mac-os`, `stripe_X.X.X_windows`, or `stripe_X.X.X_linux` `tar.gz` file, unzip it, and inside you'll have the `stripe` executable that you can run directly.
 
-On macOS or Linux, you can move this file to `/usr/local/bin` or `/usr/bin` locations to have it be runnable from anywhere. Otherwise, `cd` to the folder where you unzipped the `tar.gz file and invoke the CLI with `./stripe`.
+On macOS or Linux, you can move this file to `/usr/local/bin` or `/usr/bin` locations to have it be runnable from anywhere. Otherwise, `cd` to the folder where you unzipped the `tar.gz` file and invoke the CLI with `./stripe`.
 
 # Updating
 
