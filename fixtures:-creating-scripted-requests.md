@@ -48,13 +48,13 @@ Fixtures live in a `json` file and map to requests. An example file looks like:
 
 ### Fields
 
-`_meta` - contains information specifically for the CLI to read
-`_meta.template_version` tells the CLI which version of the template is running (allowing us to support possible backwards-incompatible changes)
-`fixtures` is list of requests to execute
-`fixtures[].name` is the name of the request, used for reference results later
-`fixtures[].path` is the relative Stripe URL to make the request to. This supports URL variables as fixture queries
-`fixtures[].method` the HTTP method for the request
-`fixtures[].params` an object the API request params to send to Stripe. The values here can be nested JSON objects, strings, integers, booleans, or fixture queries.
+* `_meta` - contains information specifically for the CLI to read
+* `_meta.template_version` tells the CLI which version of the template is running (allowing us to support possible backwards-incompatible changes)
+* `fixtures` is list of requests to execute
+* `fixtures[].name` is the name of the request, used for reference results later
+* `fixtures[].path` is the relative Stripe URL to make the request to. This supports URL variables as fixture queries
+* `fixtures[].method` the HTTP method for the request
+* `fixtures[].params` an object the API request params to send to Stripe. The values here can be nested JSON objects, strings, integers, booleans, or fixture queries.
 
 ### Fixture queries
 
