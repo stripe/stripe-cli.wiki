@@ -13,7 +13,7 @@
   - login
 
 **Contributing**
-- [Developing the Stripe ClI](/wiki/Developing-the-Stripe-CLI)
+- [Developing the Stripe ClI](wiki/Developing-the-Stripe-CLI)
 - [Feedback](https://stri.pe/cli-feedback)
 
 **Documentation**
