@@ -9,6 +9,7 @@
   - open
   - [fixtures](wiki/fixtures:-creating-scripted-requests)
   - get, post, and delete
+    - [advanced options](wiki/http-commands:-advanced-options)
   - resource commands
   - listen
   - login
