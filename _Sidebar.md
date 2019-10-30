@@ -7,6 +7,7 @@
   - status
   - config
   - open
+  - [fixtures](wiki/fixtures:-creating-scripted-requests)
   - get, post, and delete
   - resource commands
   - listen
