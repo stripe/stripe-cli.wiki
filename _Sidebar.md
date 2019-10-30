@@ -1,6 +1,6 @@
 **Features**
 - Commands
-  - [login](wiki/login-command)
+  - [login](wiki/Login-command)
   - [listen](wiki/Listen-command)
   - [trigger](wiki/Trigger-command)
     - [supported events](wiki/trigger:-supported-events)
