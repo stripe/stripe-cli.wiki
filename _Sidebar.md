@@ -1,7 +1,7 @@
 **Features**
 - Commands
   - trigger
-    - events list
+    - [supported events](wiki/trigger:-supported-events)
   - logs tail
   - samples 
   - status
