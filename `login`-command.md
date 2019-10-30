@@ -1,5 +1,3 @@
-## `login` command 
-
 The Stripe CLI runs commands using a global configuration or project-specific configuration. To configure the CLI globally, run:
 
 ```sh
