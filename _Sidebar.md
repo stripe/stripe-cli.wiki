@@ -1,12 +1,20 @@
 **Features**
 - Commands
-- Webhook triggers
-
--
-
+  - trigger
+    - events list
+  - logs tail
+  - samples 
+  - status
+  - config
+  - open
+  - get, post, and delete
+  - resource commands
+  - listen
+  - login
 
 **Contributing**
-  - Feedback
+- Developing the Stripe Cli
+- Feedback
 
 **Documentation**
 - <link to Stripe blog post
