@@ -14,7 +14,7 @@
 
 **Contributing**
 - Developing the Stripe Cli
-- Feedback
+- [Feedback](https://stri.pe/cli-feedback)
 
 **Documentation**
 - <link to Stripe blog post
