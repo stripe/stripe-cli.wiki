@@ -4,7 +4,7 @@
   - [listen](wiki/Listen-command)
   - [trigger](wiki/Trigger-command)
     - [supported events](wiki/trigger:-supported-events)
-  - logs tail
+  - [logs tail](wiki/logs-tail-command)
   - samples 
   - status
   - config
