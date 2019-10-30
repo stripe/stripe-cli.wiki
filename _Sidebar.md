@@ -1,6 +1,7 @@
 **Features**
 - Commands
   - [login](wiki/login-command)
+  - [listen](wiki/Listen-command)
   - trigger
     - [supported events](wiki/trigger:-supported-events)
   - logs tail
@@ -12,7 +13,6 @@
   - get, post, and delete
     - [advanced options](wiki/http-commands:-advanced-options)
   - resource commands
-  - listen
 
 **Contributing**
 - [Developing the Stripe ClI](wiki/Developing-the-Stripe-CLI)
