@@ -5,9 +5,9 @@
   - [trigger](wiki/Trigger-command)
     - [supported events](wiki/trigger:-supported-events)
   - [logs tail](wiki/logs-tail-command)
-  - samples 
-  - status
-  - config
+  - [samples](wiki/samples-command)
+  - [status](wiki/status-command)
+  - [config](wiki/config-command)
   - [open](wiki/open-command)
     - [support shortcuts](wiki/open-command#supported-shortcuts)
   - [fixtures](wiki/fixtures:-creating-scripted-requests)
