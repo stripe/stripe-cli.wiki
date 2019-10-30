@@ -2,7 +2,7 @@
 - Commands
   - [login](wiki/login-command)
   - [listen](wiki/Listen-command)
-  - [trigger(wiki/Trigger-command)
+  - [trigger](wiki/Trigger-command)
     - [supported events](wiki/trigger:-supported-events)
   - logs tail
   - samples 
