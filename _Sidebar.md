@@ -9,6 +9,7 @@
   - status
   - config
   - open
+    - [support shortcuts](/wiki/open-command#supported-shortcuts)
   - [fixtures](wiki/fixtures:-creating-scripted-requests)
   - get, post, and delete
     - [advanced options](wiki/http-commands:-advanced-options)
