@@ -10,7 +10,7 @@
   - [open](open-command#)
     - [support shortcuts](open-command#supported-shortcuts)
   - [fixtures](fixtures-command)
-  - [get, post, and delete commands](http-commands#)
+  - [HTTP (get, post & delete) commands](http-commands#)
   - [resource commands](resource-commands#)
     - [available commands](resource-commands#available-commands)
     - [advanced options](resource-commands#advanced-options)
