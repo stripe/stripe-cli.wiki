@@ -3,7 +3,7 @@
   - [login](wiki/login-command)
   - [listen](wiki/listen-command)
   - [trigger](wiki/trigger-command)
-    - [supported events](wiki/trigger-command-supported-events)
+    - [supported events](wiki/Trigger-command:-Supported-events)
   - [logs tail](wiki/logs-tail-command)
   - [samples](wiki/samples-command)
   - [status](wiki/status-command)
