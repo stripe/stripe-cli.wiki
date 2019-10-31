@@ -19,6 +19,7 @@
     - [Advanced options](http-(get,-post-&-delete)-commands#advanced-options)
   - [Resource commands](resource-commands#)
     - [Available commands](resource-commands#available-commands)
+- [Flags](wiki/Commands#flags)
 
 **Contributing**
 - [Code of Conduct](/stripe/stripe-cli/blob/master/CODE_OF_CONDUCT.md)
