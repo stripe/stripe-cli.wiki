@@ -10,10 +10,10 @@
   - [open](open-command#)
     - [support shortcuts](open-command#supported-shortcuts)
   - [fixtures](fixtures-command)
-  - [HTTP (get, post & delete) commands](HTTP-(get,-post-&-delete)-commands#)
+  - [HTTP (get, post & delete) commands](http-(get,-post-&-delete)-commands#)
+    - [advanced options](http-(get,-post-&-delete)-commands#advanced-options)
   - [resource commands](resource-commands#)
     - [available commands](resource-commands#available-commands)
-    - [advanced options](resource-commands#advanced-options)
 
 **Contributing**
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
