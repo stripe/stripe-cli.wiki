@@ -1,5 +1,3 @@
-### `get`, `post`, and `delete`
-
 The CLI has three commands that let you interact with the Stripe API in test mode. You can easily make `GET`, `POST`, and `DELETE` commands with the Stripe CLI.
 
 For example, you can retrieve a specific charge:
