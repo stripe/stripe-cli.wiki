@@ -11,9 +11,8 @@
   - [open](open-command#)
     - [support shortcuts](open-command#supported-shortcuts)
   - [fixtures](fixtures-command)
-  - get, post, and delete
-    - [advanced options](http-commands:-advanced-options)
   - [resource commands](resource-commands#)
+    - [advanced options](resource-commands#advanced-options)
 
 **Contributing**
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
