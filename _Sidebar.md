@@ -1,5 +1,4 @@
 **Features**
-- Commands
   - [login](login-command#)
   - [listen](listen-command#)
   - [trigger](trigger-command#)
