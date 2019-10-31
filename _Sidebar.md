@@ -8,7 +8,7 @@
   - [samples](wiki/samples-command)
   - [status](wiki/status-command)
   - [config](wiki/config-command)
-  - [open](wiki/open-command)
+  - [open](wiki/open-command#)
     - [support shortcuts](wiki/open-command#supported-shortcuts)
   - [fixtures](wiki/fixtures:-creating-scripted-requests)
   - get, post, and delete
