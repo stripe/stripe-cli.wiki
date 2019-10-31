@@ -20,6 +20,7 @@
     - [Available commands](resource-commands#available-commands)
 
 **Contributing**
+- [Code of Conduct](blob/master/CODE_OF_CONDUCT.md)
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
 - [Feedback](https://stri.pe/cli-feedback)
 
