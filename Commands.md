@@ -11,7 +11,7 @@ This page gives you the overview of the supported commands in the Stripe CLI:
 | Webhooks | |
 | | [Listen](listen-command#) |  Listen for webhook events
 | | [Trigger](trigger-command#) |  Trigger test webhook events to fire
-| Resources/HTTP | |
+| Resources & HTTP | |
 | | [delete](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
 | | [get](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
 | | [post](http-(get,-post-&-delete)-commands#)| Quickly retrieve resources from Stripe
