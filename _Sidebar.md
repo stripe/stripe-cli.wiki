@@ -1,4 +1,4 @@
-**Features**
+**Features/Commands**
   - [Login](login-command#)
   - [Listen](listen-command#)
   - [Trigger](trigger-command#)
