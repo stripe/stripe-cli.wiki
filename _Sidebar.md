@@ -1,9 +1,9 @@
 **Features**
 - Commands
-  - [login](wiki/Login-command)
-  - [listen](wiki/Listen-command)
-  - [trigger](wiki/Trigger-command)
-    - [supported events](wiki/trigger:-supported-events)
+  - [login](wiki/login-command)
+  - [listen](wiki/listen-command)
+  - [trigger](wiki/trigger-command)
+    - [supported events](wiki/trigger-command-supported-events)
   - [logs tail](wiki/logs-tail-command)
   - [samples](wiki/samples-command)
   - [status](wiki/status-command)
