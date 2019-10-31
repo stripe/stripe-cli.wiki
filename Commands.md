@@ -9,19 +9,19 @@ This page gives you the overview of the supported commands in the Stripe CLI:
 | | [open](open-command#) | Quickly open Stripe pages
 | | [fixtures](fixtures-command) |
 | Webhooks | |
-| | [Listen](listen-command#) |  Listen for webhook events
-| | [Trigger](trigger-command#) |  Trigger test webhook events to fire
+| | [listen](listen-command#) |  Listen for webhook events
+| | [trigger](trigger-command#) |  Trigger test webhook events to fire
 | Resources & HTTP | |
 | | [delete](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
 | | [get](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
 | | [post](http-(get,-post-&-delete)-commands#)| Quickly retrieve resources from Stripe
-| | [Resources](resource-commands#)|  To see more resource commands, run `stripe resources help`
+| | [resources](resource-commands#)|  To see more resource commands, run `stripe resources help`
 | Other | |
 | | [completion](completion-commands#)| Generate bash and zsh completion scripts
 | | [config](config-command#) | Manually change the config values for the CLI
 | | [feedback](feedback-commands#)| Provide us with feedback on the CLI
 | | [help](help-commands#)| Help about any command
-| | [Samples](samples-command#) | Sample integrations built by Stripe
+| | [samples](samples-command#) | Sample integrations built by Stripe
 | | [version](help-commands#)| Get the version of the Stripe CLI
 
 Use "stripe [command] --help" for more information about a command.
