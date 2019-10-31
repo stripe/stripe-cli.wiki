@@ -3,7 +3,7 @@ The Stripe CLI supports a broad range of commands. This page gives you the overv
 | Command | Description  |
 |:--------------------------- |:-----|
 | [Login](login-command#)|
-| Listen](listen-command#) |
+| [Listen](listen-command#) |
 | [Trigger](trigger-command#) |
 | [Supported events](trigger-command#supported-events) |
 | [Logs tail](logs-tail-command#) |
