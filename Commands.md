@@ -1,4 +1,4 @@
-This page gives you the overview of the supported commands in the Stripe CLI:
+Overview of the supported commands in the Stripe CLI:
 
 | Area | Command | Description  |
 |:-----|:----- |:-----|
