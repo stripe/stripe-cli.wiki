@@ -14,6 +14,7 @@
     - [Advanced options](http-(get,-post-&-delete)-commands#advanced-options)
   - [Resource commands](resource-commands#)
     - [Available commands](resource-commands#available-commands)
+  - [Telemetry](telemetry)
 
 **Contributing**
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
