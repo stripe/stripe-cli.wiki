@@ -1,5 +1,7 @@
 **Getting started**
  - [Installation](installation)
+- [Using the Stripe CLI](https://stripe.com/docs/stripe-cli)
+- [Using Stripe API Keys](using-stripe-api-keys#)
  - [Telemetry](telemetry)
 
 **Features**
@@ -25,7 +27,3 @@
 - [Code of Conduct](/stripe/stripe-cli/blob/master/CODE_OF_CONDUCT.md)
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
 - [Feedback](https://stri.pe/cli-feedback)
-
-**Documentation**
-- [Using the Stripe CLI](https://stripe.com/docs/stripe-cli)
-- [Using Stripe API Keys](using-stripe-api-keys#)
