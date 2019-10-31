@@ -27,7 +27,7 @@
      - [`help`](help-commands#)
      - [`samples`](samples-command#)
      - [`version`](version-commands#)
-- [Flags](wiki/Commands#flags)
+- [Flags](flags#)
 
 **Contributing**
 - [Code of Conduct](/stripe/stripe-cli/blob/master/CODE_OF_CONDUCT.md)
