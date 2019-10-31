@@ -6,10 +6,6 @@ $ stripe charges create --amount=100 --currency=usd --source=tok_visa
 $ stripe charges update ch_123 -d "metadata[key]=value"
 ```
 
-For a full list of available resources, type `stripe resources` or the [wiki page](https://github.com/stripe/stripe-cli/wiki/resources:-available-commands#available-commands).
-
-### Available commands
-
 The Stripe CLI has commands available to interact with all Stripe API resources. For example, with charges you could write:
 
 ```
@@ -25,7 +21,7 @@ $ stripe charges --help
 ```
 
 ## Available commands
-The full list of available top-level commands is:
+For a full list of available resources, type `stripe resources` or or see this list:
 
 ```
   3d_secure
