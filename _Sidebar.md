@@ -26,7 +26,7 @@
      - [`feedback`](feedback-commands#)
      - [`help`](help-commands#)
      - [`samples`](samples-command#)
-     - [`version`](version-commands#)|
+     - [`version`](version-commands#)
 - [Flags](wiki/Commands#flags)
 
 **Contributing**
