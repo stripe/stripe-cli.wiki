@@ -11,18 +11,22 @@
      - [`logs`](logs-tail-command#)
      - [`status`](status-command#)
      - [`open`](open-command#)
-        - [Supported shortcuts](open-command#supported-shortcuts)
-  - [`fixtures`](fixtures-command)
-    - [`listen`](listen-command#)
-  - [`trigger`](trigger-command#)
-    - [Supported events](trigger-command#supported-events)
-  - [`samples`](samples-command#)
-  - [`config`](config-command#)
-
-  - [HTTP (get, post & delete) commands](http-(get,-post-&-delete)-commands#)
-    - [Advanced options](http-(get,-post-&-delete)-commands#advanced-options)
-  - [`resource commands`](resource-commands#)
-    - [Available commands](resource-commands#available-commands)
+     - [`fixtures`](fixtures-command)
+   - Webhooks
+     - [`listen`](listen-command#)
+     - [`trigger`](trigger-command#)
+   - Resources & HTTP 
+     - [`delete`](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
+     - [`get`](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
+     - [`post`](http-(get,-post-&-delete)-commands#)| Quickly retrieve resources from Stripe
+     - [`resources`](resource-commands#)|  To see more resource commands, run `stripe resources help`
+   - Other
+     - [`completion`](completion-commands#)
+     - [`config`](config-command#)
+     - [`feedback`](feedback-commands#)
+     - [`help`](help-commands#)
+     - [`samples`](samples-command#)
+     - [`version`](version-commands#)|
 - [Flags](wiki/Commands#flags)
 
 **Contributing**
