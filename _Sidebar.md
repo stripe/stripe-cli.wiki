@@ -11,6 +11,7 @@
     - [support shortcuts](open-command#supported-shortcuts)
   - [fixtures](fixtures-command)
   - [resource commands](resource-commands#)
+    - [available commands](resource-commands#available-commands)
     - [advanced options](resource-commands#advanced-options)
 
 **Contributing**
