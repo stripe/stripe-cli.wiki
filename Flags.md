@@ -1,5 +1,7 @@
 The Stripe CLI supports a number of `flags` which you can pass to the any `command`.
 
+## Support flags:
+
 ```
       --api-key string        Your API key to use for the command
       --color string          turn on/off color output (on, off, auto)
