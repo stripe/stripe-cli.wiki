@@ -2,7 +2,8 @@
  - [Installation](installation)
  - [Telemetry](telemetry)
 
-**Commands**
+**Features**
+- [Commands](commands#)
   - [Login](login-command#)
   - [Listen](listen-command#)
   - [Trigger](trigger-command#)
