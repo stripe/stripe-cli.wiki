@@ -1,5 +1,3 @@
-## Installation
-
 ### macOS
 
 _homebrew:_
