@@ -1,6 +1,6 @@
 The Stripe CLI supports a number of `flags` which you can pass to the any `command`.
 
-## Support flags:
+## Supported flags:
 
 | Flag | Shortcut | Description  |
 |:-----|:----- |:-----|
