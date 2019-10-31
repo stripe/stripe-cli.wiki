@@ -16,10 +16,10 @@
      - [`listen`](listen-command#)
      - [`trigger`](trigger-command#)
    - Resources & HTTP 
-     - [`delete`](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
-     - [`get`](http-(get,-post-&-delete)-commands#)|  Quickly retrieve resources from Stripe
-     - [`post`](http-(get,-post-&-delete)-commands#)| Quickly retrieve resources from Stripe
-     - [`resources`](resource-commands#)|  To see more resource commands, run `stripe resources help`
+     - [`delete`](http-(get,-post-&-delete)-commands#)
+     - [`get`](http-(get,-post-&-delete)-commands#)
+     - [`post`](http-(get,-post-&-delete)-commands#)
+     - [`resources`](resource-commands#)
    - Other
      - [`completion`](completion-commands#)
      - [`config`](config-command#)
