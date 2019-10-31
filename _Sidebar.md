@@ -1,4 +1,8 @@
-**Features/Commands**
+**Getting started**
+ - [Installation](installation)
+ - [Telemetry](telemetry)
+
+**Commands**
   - [Login](login-command#)
   - [Listen](listen-command#)
   - [Trigger](trigger-command#)
@@ -14,7 +18,6 @@
     - [Advanced options](http-(get,-post-&-delete)-commands#advanced-options)
   - [Resource commands](resource-commands#)
     - [Available commands](resource-commands#available-commands)
-  - [Telemetry](telemetry)
 
 **Contributing**
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
