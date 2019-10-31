@@ -1,18 +1,18 @@
 **Features**
 - Commands
-  - [login](Login-command#)
-  - [listen](/Listen-command#)
-  - [trigger](/trigger-command#)
-    - [supported events](wiki/trigger-command#supported-events)
-  - [logs tail](wiki/logs-tail-command#)
-  - [samples](wiki/samples-command#)
-  - [status](wiki/status-command#)
-  - [config](wiki/config-command#)
-  - [open](wiki/open-command#)
-    - [support shortcuts](wiki/open-command#supported-shortcuts)
-  - [fixtures](wiki/fixtures-command)
+  - [login](login-command#)
+  - [listen](listen-command#)
+  - [trigger](trigger-command#)
+    - [supported events](trigger-command#supported-events)
+  - [logs tail](logs-tail-command#)
+  - [samples](samples-command#)
+  - [status](status-command#)
+  - [config](config-command#)
+  - [open](open-command#)
+    - [support shortcuts](open-command#supported-shortcuts)
+  - [fixtures](fixtures-command)
   - get, post, and delete
-    - [advanced options](wiki/http-commands:-advanced-options)
+    - [advanced options](http-commands:-advanced-options)
   - resource commands
 
 **Contributing**
