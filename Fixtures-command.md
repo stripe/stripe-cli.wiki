@@ -1,5 +1,3 @@
-# Fixtures
-
 The `fixtures` command lets you run a `json` file as a series of API requests. This can be useful for things like filling data, executing specific flows, or testing API behavior.
 
 ## Specification
