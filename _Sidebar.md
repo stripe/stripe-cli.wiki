@@ -6,17 +6,19 @@
 
 **Features**
 - [Commands](commands#)
-  - [`login`](login-command#)
-  - [`listen`](listen-command#)
+   - Stripe
+     - [`login`](login-command#)
+     - [`logs`](logs-tail-command#)
+     - [`status`](status-command#)
+     - [`open`](open-command#)
+        - [Supported shortcuts](open-command#supported-shortcuts)
+  - [`fixtures`](fixtures-command)
+    - [`listen`](listen-command#)
   - [`trigger`](trigger-command#)
     - [Supported events](trigger-command#supported-events)
-  - [`logs tail`](logs-tail-command#)
   - [`samples`](samples-command#)
-  - [`status`](status-command#)
   - [`config`](config-command#)
-  - [`open`](open-command#)
-    - [Supported shortcuts](open-command#supported-shortcuts)
-  - [`fixtures`](fixtures-command)
+
   - [HTTP (get, post & delete) commands](http-(get,-post-&-delete)-commands#)
     - [Advanced options](http-(get,-post-&-delete)-commands#advanced-options)
   - [`resource commands`](resource-commands#)
