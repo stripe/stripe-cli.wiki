@@ -1,7 +1,7 @@
 **Features**
 - Commands
   - [login](wiki/Login-command#)
-  - [listen](wiki/listen-command#)
+  - [listen](wiki/Listen-command#)
   - [trigger](wiki/trigger-command#)
     - [supported events](wiki/trigger-command#supported-events)
   - [logs tail](wiki/logs-tail-command#)
