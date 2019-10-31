@@ -13,7 +13,7 @@
   - [fixtures](fixtures-command)
   - get, post, and delete
     - [advanced options](http-commands:-advanced-options)
-  - resource commands
+  - [resource commands](resource-commands#)
 
 **Contributing**
 - [Developing the Stripe ClI](developing-the-stripe-cli#)
