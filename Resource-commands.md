@@ -9,7 +9,7 @@ $ stripe charges update ch_123 -d "metadata[key]=value"
 The Stripe CLI has commands available to interact with all Stripe API resources. For example, with charges you could write:
 
 ```
-$ stripe charges create amount=100 currency=usd source=tok_visa
+$ stripe charges create --amount=100 --currency=usd --source=tok_visa
 ```
 
 All commands support making live requests with the `--livemode` flag.
