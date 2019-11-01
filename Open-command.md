@@ -6,7 +6,7 @@ $ stripe open <shortcut>
 
 All of the available shortcuts are listed below.
 
-For dashboard pages, you can also add the `--livemode` flag to open the page directly in live mode.
+For dashboard pages, you can also add the `--live` flag to open the page directly in live mode.
 
 ### Supported shortcuts
 
