@@ -32,8 +32,6 @@ For a full list of available resources, type `stripe resources` or or see this l
   balance
   balance_transactions
   bank_accounts
-  bitcoin_receivers
-  bitcoin_transactions
   capabilities
   cards
   charges
@@ -53,7 +51,6 @@ For a full list of available resources, type `stripe resources` or or see this l
   files
   invoiceitems
   invoices
-  issuer_fraud_records
   issuing
   line_items
   login_links
@@ -67,7 +64,6 @@ For a full list of available resources, type `stripe resources` or or see this l
   plans
   products
   radar
-  recipients
   refunds
   reporting
   reviews
