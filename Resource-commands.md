@@ -12,7 +12,7 @@ The Stripe CLI has commands available to interact with all Stripe API resources.
 $ stripe charges create --amount=100 --currency=usd --source=tok_visa
 ```
 
-All commands support making live requests with the `--livemode` flag.
+All commands support making live requests with the `--live` flag.
 
 To see what actions you can make, use the `help` command on any resource:
 
