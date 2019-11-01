@@ -31,5 +31,5 @@
 
 **Contributing**
 - [Code of Conduct](/stripe/stripe-cli/blob/master/CODE_OF_CONDUCT.md)
-- [Developing the Stripe ClI](developing-the-stripe-cli#)
+- [Developing the Stripe CLI](developing-the-stripe-cli#)
 - [Feedback](https://stri.pe/cli-feedback)
