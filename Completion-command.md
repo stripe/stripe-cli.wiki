@@ -12,12 +12,12 @@ To load automatically, move to zsh's autocomplete directory or do a directory of
 
 
 `
-mv stripe-completion.zsh ~/.strip
+mv stripe-completion.zsh ~/.stripe
 `
 
 Include the directory in your $fpath, for example by adding in ~/.zshrc:
 ```
-  fpath=(path/to/zsh-completions/src $fpath)
+  fpath=("~/.stripe" $fpath)
 ``
 
 Curious to learn more about ZSH autocompletion scripts? We recommend, https://mads-hartmann.com/2017/08/06/writing-zsh-completion-scripts.html
