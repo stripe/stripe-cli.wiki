@@ -16,9 +16,10 @@ mv stripe-completion.zsh ~/.stripe
 `
 
 Include the directory in your $fpath, for example by adding in ~/.zshrc:
+
 ```
-  fpath=("~/.stripe" $fpath)
-``
+fpath=("~/.stripe" $fpath)
+```
 
 Curious to learn more about ZSH autocompletion scripts? We recommend, https://mads-hartmann.com/2017/08/06/writing-zsh-completion-scripts.html
 
