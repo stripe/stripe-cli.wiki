@@ -21,12 +21,12 @@
      - [`post`](http-(get,-post-&-delete)-commands#)
      - [`resources`](resource-commands#)
    - Other
-     - [`completion`](completion-commands#)
+     - [`completion`](completion-command#)
      - [`config`](config-command#)
-     - [`feedback`](feedback-commands#)
+     - [`feedback`](feedback-command#)
      - [`help`](help-commands#)
      - [`samples`](samples-command#)
-     - [`version`](version-commands#)
+     - [`version`](version-command#)
 - [Flags](flags#)
 
 **Contributing**
