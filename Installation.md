@@ -1,4 +1,4 @@
-Stripe CLI is available for MacOS, Windows, and Linux for Debian, Ubuntu, RedHat and CentOS. Use the instructions below to install on your preferred platform.
+Stripe CLI is available for macOS, Windows, and Linux for Debian, Ubuntu, RedHat, and CentOS. Use the instructions below to install on your preferred platform.
 
 ### macOS
 
