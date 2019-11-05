@@ -2,7 +2,8 @@
  - [Installation](installation)
 - [Using the Stripe CLI](https://stripe.com/docs/stripe-cli)
 - [Using Stripe API Keys](using-stripe-api-keys)
- - [Telemetry](telemetry)
+- [Using with Docker](using-with-docker)
+- [Telemetry](telemetry)
 
 **Features**
 - [Commands](commands#)
