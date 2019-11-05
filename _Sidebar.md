@@ -8,7 +8,7 @@
 - [Commands](commands#)
    - Stripe
      - [`login`](login-command#)
-     - [`logs`](logs-tail-command#)
+     - [`logs tails`](logs-tail-command#)
      - [`status`](status-command#)
      - [`open`](open-command#)
      - [`fixtures`](fixtures-command)
