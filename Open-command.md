@@ -54,11 +54,11 @@ dashboard/webhooks                 => https://dashboard.stripe.com/test/webhooks
 docs                               => https://stripe.com/docs
 ```
 
-### Live mode
-For any Stripe Dashboard links that have `/test/` in them, you can run the `open` command with the `--livemode` flag to open non-test links in the dashboard. For example:
+### Live
+For any Stripe Dashboard links that have `/test/` in them, you can run the `open` command with the `--live` flag to open non-test links in the dashboard. For example:
 
 ```
-$ stripe open dashboard/apikeys --livemode
+$ stripe open dashboard/apikeys --live
 ```
 
 will open `https://dashboard.stripe.com/apikeys` instead of `https://dashboard.stripe.com/test/apikeys`
