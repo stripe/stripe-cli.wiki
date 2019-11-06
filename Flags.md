@@ -6,7 +6,7 @@ The Stripe CLI supports a number of `flags` which you can pass to the any `comma
 |:-----|:----- |:-----|
 `--api-key <string>` | |  Your API key to use for the command
 `--color <string>` | | Turn on/off color output (on, off, auto)
-`--config <string>` | | Config file (default is $HOME/.config/stripe/config.toml)
+`--config <string>` | | Config file (default is `$HOME/.config/stripe/config.toml`)
 `--device-name <string>` | | Device name
 `--help` | `-h` | Help for Stripe
 `--log-level <string>` | | Log level (debug, info, warn, error) (default "info")
