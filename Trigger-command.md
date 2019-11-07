@@ -23,6 +23,7 @@ Currently, the Stripe CLI supports triggering the following webhooks events:
   customer.updated
   customer.source.created
   customer.source.updated
+  customer.subscription.created
   customer.subscription.deleted
   customer.subscription.updated
   invoice.created
@@ -30,6 +31,7 @@ Currently, the Stripe CLI supports triggering the following webhooks events:
   invoice.payment_failed
   invoice.payment_succeeded
   invoice.updated
+  payment_intent.amount_capturable_updated
   payment_intent.created
   payment_intent.payment_failed
   payment_intent.succeeded
