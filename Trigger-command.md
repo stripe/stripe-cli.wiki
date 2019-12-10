@@ -12,6 +12,7 @@ $ stripe trigger <event>
 Currently, the Stripe CLI supports triggering the following webhooks events:
 
 ```
+  balance.available
   charge.captured
   charge.dispute.created
   charge.failed
@@ -20,22 +21,27 @@ Currently, the Stripe CLI supports triggering the following webhooks events:
   checkout.session.completed
   customer.created
   customer.deleted
-  customer.updated
   customer.source.created
   customer.source.updated
   customer.subscription.created
   customer.subscription.deleted
   customer.subscription.updated
+  customer.updated
   invoice.created
   invoice.finalized
   invoice.payment_failed
   invoice.payment_succeeded
   invoice.updated
   payment_intent.amount_capturable_updated
+  payment_intent.canceled
   payment_intent.created
   payment_intent.payment_failed
   payment_intent.succeeded
   payment_method.attached
+  setup_intent.canceled
+  setup_intent.created
+  setup_intent.setup_failed
+  setup_intent.succeeded
 ```
 
 Events are triggered by making corresponding requests against the Stripe API, setting up additional objects as necessary. This means that triggering events will have side effects and will have properly backed API objects.
