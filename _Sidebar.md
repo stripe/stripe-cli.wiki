@@ -28,6 +28,7 @@
      - [`feedback`](feedback-command)
      - [`help`](help-commands)
      - [`samples`](samples-command)
+     - [`serve`](serve-command)
      - [`version`](version-command)
 - [Flags](flags#)
 
