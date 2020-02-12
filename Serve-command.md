@@ -1,4 +1,4 @@
-With the `serve` command you can easily spin up a local HTTP server out of a directory. By default the directory will be the current directory (`.`) but you can also specify a specific path.
+With the `serve` command you can easily spin up a local HTTP server to serve static files. By default the directory will be the current directory (`.`) but you can also specify a specific path.
 
 
 ```sh
