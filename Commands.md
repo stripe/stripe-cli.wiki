@@ -22,6 +22,7 @@ Overview of the supported commands in the Stripe CLI:
 | | [`feedback`](feedback-commands#)| Provide us with feedback on the CLI
 | | [`help`](help-commands#)| Help about any command
 | | [`samples`](samples-command#) | Sample integrations built by Stripe
+| | [`serve`](serve#)| Serve static files locally
 | | [`version`](help-commands#)| Get the version of the Stripe CLI
 
 Use "stripe [command] --help" for more information about a command.
