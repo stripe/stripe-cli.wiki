@@ -5,7 +5,7 @@ If you're working on developing the CLI, it's recommended that you alias the go 
 The Stripe CLI is built using Go. To download and compile the source code, run:
 
 ```sh
-$ go get -u github.com/stripe/stripe-cli/...
+$ go get -v -u github.com/stripe/stripe-cli/...
 ```
 
 After installing, `cd` into the directory and setup the dependencies:
