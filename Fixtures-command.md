@@ -17,6 +17,7 @@ Fixtures live in a `json` file and map to requests. An example file looks like:
       "params": {
         "name": "Bender Bending Rodriguez",
         "email": "bender@planex.com",
+        "source": "tok_amex",
         "address": {
           "line1": "1 Planet Express St",
           "city": "New New York"
@@ -29,7 +30,6 @@ Fixtures live in a `json` file and map to requests. An example file looks like:
       "method": "post",
       "params": {
         "customer": "${cust_bender:id}",
-        "source": "tok_amex",
         "amount": 100,
         "currency": "usd",
         "capture": false
