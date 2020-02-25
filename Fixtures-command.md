@@ -62,4 +62,8 @@ When you give a request a name, the CLI will store the response to use in other 
 ${name:json_path}
 ```
 
-Queries must start with `${` and end with `}`. `name` is the name of the request assigned as part of the fixture (`fixtures[].name`) and the `json_path` is a dot-path to the specific variable requested (for example `id` for top-level id or `data.name` for nested data).
+Queries must start with `${` and end with `}`. `name` is the name of the request assigned as part of the fixture (`fixtures[].name`) and the `json_path` is a dot-path to the specific variable requested, for example: 
+
+- `${cust_bender:id}`: to access a top-level attribute
+- `${cust_bender:billing_details.address.country}`: to access nested data
+- `${cust_bender:subscriptions.data.[0].id}`: to access data within a list
