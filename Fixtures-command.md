@@ -17,6 +17,7 @@ Fixtures live in a `json` file and map to requests. An example file looks like:
       "params": {
         "name": "Bender Bending Rodriguez",
         "email": "bender@planex.com",
+        "phone": "${.env:PHONE}",
         "source": "tok_amex",
         "address": {
           "line1": "1 Planet Express St",
@@ -59,7 +60,8 @@ Fixtures live in a `json` file and map to requests. An example file looks like:
 When you give a request a name, the CLI will store the response to use in other requests. The structure of this is:
 
 ```
-${name:json_path}
+Accessing attributes in responses: ${name:json_path}
+Accessing environment variables: ${.env:VARIABLE_NAME}
 ```
 
 Queries must start with `${` and end with `}`. `name` is the name of the request assigned as part of the fixture (`fixtures[].name`) and the `json_path` is a dot-path to the specific variable requested, for example: 
@@ -67,3 +69,4 @@ Queries must start with `${` and end with `}`. `name` is the name of the request
 - `${cust_bender:id}`: to access a top-level attribute
 - `${cust_bender:billing_details.address.country}`: to access nested data
 - `${cust_bender:subscriptions.data.[0].id}`: to access data within a list
+- `${.env:PHONE}`: to access environment variables, supports `.env` files
