@@ -32,6 +32,9 @@ Currently, the Stripe CLI supports triggering the following webhooks events:
   invoice.payment_failed
   invoice.payment_succeeded
   invoice.updated
+  issuing_authorization.request
+  issuing_card.created
+  issuing_cardholder.created
   payment_intent.amount_capturable_updated
   payment_intent.canceled
   payment_intent.created
