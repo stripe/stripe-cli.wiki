@@ -1,6 +1,6 @@
 The CLI will allow you to trigger a few test webhook events to conduct local testing. These test webhook events are real objects on the API and may trigger other webhook events as part of the test (e.g. triggering `payment_intent.succeeded` will also trigger `payment_intent.created`).
 
-The webhook events we currently support are listed in the CLI (`stripe help trigger`) or in the list below.
+The webhook events we currently support are listed in the CLI (`$ stripe help trigger`) or in the list below.
 
 To trigger an event, run:
 
@@ -18,8 +18,8 @@ Currently, the Stripe CLI supports triggering the following webhooks events:
   charge.failed
   charge.refunded
   charge.succeeded
-  checkout.session.async_payment_failed
-  checkout.session.async_payment_succeeded
+  checkout.session.async_payment_failed (NOTE: needs to be run with a UK Stripe account)
+  checkout.session.async_payment_succeeded (NOTE: needs to be run with a UK Stripe account)
   checkout.session.completed
   customer.created
   customer.deleted
