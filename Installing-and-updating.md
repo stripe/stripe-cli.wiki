@@ -10,6 +10,14 @@ Alternatively, if you do not or cannot use a package manager, you can download t
 
 On macOS or Linux, you can move this file to `/usr/local/bin` or `/usr/bin` locations to have it be runnable from anywhere. Otherwise, `cd` to the folder where you unzipped the `tar.gz` file and invoke the CLI with `./stripe`.
 
+## Building from source
+
+The Stripe CLI is built using Go. You can
+```shell
+go get -u github.com/stripe/stripe-cli/...
+```
+to build and compile the source code, or clone the repository into your `GOPATH` and run `make build` to generate a binary.
+`
 # Updating
 
 ## With a package manager
