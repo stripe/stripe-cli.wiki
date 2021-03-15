@@ -2,7 +2,7 @@ If you're working on developing the CLI, it's recommended that you alias the go 
 
 ### Installation
 
-The Stripe CLI is built using Go. To download and compile the source code, run:
+The Stripe CLI is built using Go. You will need at least go version 1.16 to develop. To download and compile the source code, run:
 
 ```sh
 $ go get -v -u github.com/stripe/stripe-cli/...
