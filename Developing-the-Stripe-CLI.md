@@ -35,7 +35,7 @@ You can invoke the local version of the CLI by running:
 $ go run cmd/stripe/main.go
 ```
 
-Optionally, you can add this to your shell profile to make running the local version a little easier.
+Optionally, you can add this to your shell profile to make running the local version a little easier. Note that this command will only work when from the `stripe-cli` directory. An absolute path to the CLI folder won't work either.
 ```sh
 alias stripe-dev='go run cmd/stripe/main.go'
 ```
