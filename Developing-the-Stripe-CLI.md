@@ -1,17 +1,25 @@
-If you're working on developing the CLI, it's recommended that you alias the go command to run the dev version. Place this in your shell rc file (such as `.bashrc` or `.zshrc`)
+## Installation
 
-### Installation
+The Stripe CLI is built using Go. Installation instructions vary slightly based on which version of `go` you have installed locally (checked using `go version`). 
 
-The Stripe CLI is built using Go. You will need at least go version 1.16 to develop. To download and compile the source code, run:
+For `1.18.x` or greater, run the following:
+
+1. `git clone` this repo
+2. `cd stripe-cli`
+3. `go get ./...`
+
+If you're using `v1.16` (the minimum supported) or `v1.17`, run:
 
 ```sh
 $ go get -v -u github.com/stripe/stripe-cli/...
+$ cd go/src/github.com/stripe/stripe-cli
 ```
 
-After installing, `cd` into the directory and setup the dependencies:
+---
+
+No matter how you installed, you can now setup the dependencies:
 
 ```sh
-$ cd go/src/github.com/stripe/stripe-cli
 $ make setup
 ```
 
