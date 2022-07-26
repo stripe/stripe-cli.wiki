@@ -4,7 +4,6 @@ These pages contains a range of documentation for the Stripe CLI covering everyt
 
 Please use the sidebar to navigate.
 
-![cli](https://raw.githubusercontent.com/stripe/stripe-cli/simplified-readme/docs/cli.svg)
 
 
 
