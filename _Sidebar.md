@@ -1,6 +1,6 @@
 **Getting started**
 - [Installation](installation)
-- [Using the Stripe CLI](https://stripe.com/docs/stripe-cli)
+- [Using the Stripe CLI](https://docs.stripe.com/cli)
 - [Using Stripe API Keys](using-stripe-api-keys)
 - [Using with Docker](using-with-docker)
 - [Telemetry](telemetry)

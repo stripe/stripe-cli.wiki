@@ -1,8 +1,6 @@
-Welcome to the Stripe CLI wiki 
+Welcome to the Stripe CLI wiki.
 
-These pages contains a range of documentation for the Stripe CLI covering everything from features to contribution guidelines.
-
-Please use the sidebar to navigate.
+Check the [Stripe CLI docs](https://docs.stripe.com/cli) for the most up-to-date commands, features, plugins, and more.
 
 
 
