@@ -1,5 +1,5 @@
 **Getting started**
- - [Installation](installation)
+- [Installation](installation)
 - [Using the Stripe CLI](https://stripe.com/docs/stripe-cli)
 - [Using Stripe API Keys](using-stripe-api-keys)
 - [Using with Docker](using-with-docker)
@@ -34,5 +34,5 @@
 
 **Contributing**
 - [Code of Conduct](/stripe/stripe-cli/blob/master/CODE_OF_CONDUCT.md)
-- [Developing the Stripe CLI](developing-the-stripe-cli#)
+- [Developing the Stripe CLI](/stripe/stripe-cli/blob/master/CONTRIBUTING.md)
 - [Feedback](https://stri.pe/cli-feedback)
