@@ -21,66 +21,9 @@ $ stripe charges --help
 ```
 
 ## Available commands
-For a full list of available resources, type `stripe resources` or or see this list:
 
-```
-  3d_secure
-  account_links
-  accounts
-  apple_pay_domains
-  application_fees
-  balance
-  balance_transactions
-  bank_accounts
-  capabilities
-  cards
-  charges
-  checkout
-  country_specs
-  coupons
-  credit_notes
-  customer_balance_transactions
-  customers
-  disputes
-  ephemeral_keys
-  events
-  exchange_rates
-  external_accounts
-  fee_refunds
-  file_links
-  files
-  invoiceitems
-  invoices
-  issuing
-  line_items
-  login_links
-  order_returns
-  orders
-  payment_intents
-  payment_methods
-  payment_sources
-  payouts
-  persons
-  plans
-  products
-  radar
-  refunds
-  reporting
-  reviews
-  scheduled_query_runs
-  setup_intents
-  skus
-  sources
-  subscription_items
-  subscription_schedules
-  subscriptions
-  tax_ids
-  tax_rates
-  terminal
-  tokens
-  topups
-  transfer_reversals
-  transfers
-  usage_records
-  webhook_endpoints
+Run the `resources` command for an up-to-date list of resources:
+
+```sh
+$ stripe resources
 ```
